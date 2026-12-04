@@ -12,6 +12,8 @@ output: [1, 2]
 I can iterate through the array once and count how many elements are smaller than the target and how many elements are equal to the target.
 The number of smaller elements determines the starting index, and the number of equal elements determines how many consecutive indices we need to return.
 This approach reduces the time complexity from O(n log n) to O(n), with O(1) extra space, excluding the output.
+
+https://app.notion.com/p/423171a06793800182d2ef14497356bc?v=3b5171a06793805dba62000c1db7b96d&source=copy_link
 */
 
 import java.util.*;

@@ -1,4 +1,5 @@
 /* 2406
+https://app.notion.com/p/253-423171a0679380748058f24626c86067?v=350171a0679380b9b41d000c4182fbe3&source=copy_link
 给你一个二维整数数组 intervals ，其中 intervals[i] = [lefti, righti] 表示 闭 区间 [lefti, righti] 。
 你需要将 intervals 划分为一个或者多个区间 组 ，每个区间 只 属于一个组，且同一个组中任意两个区间 不相交 。
 请你返回 最少 需要划分成多少个组。

@@ -11,6 +11,9 @@ word breaks (spaces): "xxxxx"
 Example message:
 
 ".-.xxx..-xxxxx-.-" => "AB C" */
+/*
+https://app.notion.com/p/418171a0679380da85bac41be5d0bb23?v=3b5171a06793805dba62000c1db7b96d&source=copy_link
+*/
 public class Main {
     private static final String[] MORSE = {
         ".-", "-...", "-.-.", "-..", ".", "..-.", "--.",

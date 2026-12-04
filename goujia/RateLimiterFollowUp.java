@@ -7,6 +7,9 @@ user 和 experience 各一个窗口：
 t=3 的 user 2 是第一次来，照样被拒，因为 A 在 t=1 放行过。
 
 */
+/*
+https://app.notion.com/p/rate-limiter-followup-3a1171a06793805fb3c2d0c731f59a8f?v=399171a06793809f8ef0000c95562d01&source=copy_link
+*/
 
 import java.util.*;
 

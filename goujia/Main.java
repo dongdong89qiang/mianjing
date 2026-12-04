@@ -22,6 +22,8 @@ logger.shouldPrintMessage(8, "bar");  // 8 < 12, return false
 logger.shouldPrintMessage(10, "foo"); // 10 < 11, return false
 logger.shouldPrintMessage(11, "foo"); // 11 >= 11, return true, next allowed timestamp for "foo" is 11 + 10 = 21
 
+https://app.notion.com/p/359-Logger-RateLimiter-390171a0679380d1a85cd98e7a643132?v=350171a0679380b9b41d000c4182fbe3&source=copy_link
+
 */
 
 import java.util.ArrayDeque;

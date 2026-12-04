@@ -1,4 +1,5 @@
 /*
+ https://app.notion.com/p/SET-HEAP-Tracker-41d171a0679380b9b358c7b17a7377f6?v=3b5171a06793805dba62000c1db7b96d&source=copy_link
 We have a lot of servers our program is keeping track of. The schema for a server name is {type}-{number}.
 For example: api-1, api-2, etc. Sometimes we need to decommission a server.
 The next time we allocate a server of that type, we want to fill any gaps in server number left behind by

@@ -12,6 +12,8 @@ Fee calculation formula:
 Fee = 2 + 0.1 × Total Distance
 Assume you can directly get the distance between two checkpoints via the API:
 getDistance(a, b)
+*/ /*
+https://app.notion.com/p/Log-class-Log-List-Log-421171a0679380ef9565f04dd61df090?v=3b5171a06793805dba62000c1db7b96d&source=copy_link
 */
 import java.util.*;
 
